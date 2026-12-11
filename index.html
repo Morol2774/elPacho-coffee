@@ -78,8 +78,7 @@ header a:not(.tag):not(.logo):hover,.cv a:not(.tag):hover{color:var(--or)}
 .space-img{left:calc(1284*var(--u));top:calc(858*var(--u));width:calc(219*var(--u));height:calc(137*var(--u))}
 .address{right:calc(39*var(--u));top:calc(38*var(--u));text-align:right;font:700 max(13px,calc(16.5*var(--u)))/1.4 Inter,sans-serif;font-style:normal;text-transform:uppercase}
 .address .tag{font-size:max(13px,calc(16*var(--u)));margin-bottom:.8em}
-.address .map{display:inline-block;margin-top:.7em;font-weight:500;font-size:.82em}
-.address .map:hover{text-decoration:underline}
+.address .tag.map{display:inline-flex;gap:.4em;align-items:center;margin:.9em 0 0;font-size:max(12px,calc(14*var(--u)));padding:.55em .8em;text-transform:uppercase}
 .vert{right:calc(24*var(--u));top:calc(392*var(--u));writing-mode:vertical-rl;font:500 max(11px,calc(12*var(--u)))/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .hours{left:calc(35*var(--u));top:calc(846*var(--u));display:flex;gap:calc(22*var(--u));align-items:stretch}
 .hours h2{writing-mode:vertical-rl;transform:rotate(180deg);font:800 max(18px,calc(25*var(--u)))/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding-left:calc(20*var(--u));border-left:2px solid var(--ink)}
@@ -118,10 +117,10 @@ header a:not(.tag):not(.logo):hover,.cv a:not(.tag):hover{color:var(--or)}
   </svg>
   <p class="slogan"><span>Single</span><span>origin.</span><span>Roasted</span><span>here.</span></p>
   <p class="sub">Family-run roaster, across from Union Station.</p>
-  <a class="tag cta" href="#visit">Visit us <span aria-hidden="true">→</span></a>
+  <a class="tag cta beam" href="#visit">Visit us <span aria-hidden="true">→</span></a>
   <a class="tag space-tag" href="#space">the space</a>
   <a class="space-img" href="#space"><img src="img/mural-wide.jpg" alt="El Pacho mural: an orange spray-painted face on a block wall"></a>
-  <address class="address"><span class="tag">Address</span><br>40 University Ave, Unit 8<br>Toronto, ON<br>M5J 1T1<br><a class="map" href="https://maps.google.com/?q=40+University+Ave+Unit+8+Toronto" target="_blank" rel="noopener">View on map ↗</a></address>
+  <address class="address"><span class="tag">Address</span><br>40 University Ave, Unit 8<br>Toronto, ON<br>M5J 1T1<br><a class="tag map beam" href="https://maps.google.com/?q=40+University+Ave+Unit+8+Toronto" target="_blank" rel="noopener">View on map <span aria-hidden="true">↗</span></a></address>
   <p class="vert">Family-run · Toronto · Concept for approval</p>
   <section class="hours" aria-labelledby="hrs">
    <h2 id="hrs">Hours</h2>
@@ -332,7 +331,7 @@ header a:not(.tag):not(.logo):hover,.cv a:not(.tag):hover{color:var(--or)}
   <span class="tag">Address</span>
   <address>40 University Ave, Unit 8<br>Toronto, ON M5J 1T1</address>
   <p class="note">Right across from Union Station.</p>
-  <a class="tag go" href="https://maps.google.com/?q=40+University+Ave+Unit+8+Toronto" target="_blank" rel="noopener">Get directions <span aria-hidden="true">→</span></a>
+  <a class="tag go beam" href="https://maps.google.com/?q=40+University+Ave+Unit+8+Toronto" target="_blank" rel="noopener">Get directions <span aria-hidden="true">→</span></a>
  </div>
  <div class="blk v-hrs"><h3>Hours</h3><dl><dt>Mon – Fri</dt><dd>07:00 – 18:00</dd><dt>Sat</dt><dd>07:00 – 18:00</dd><dt>Sun</dt><dd>07:00 – 18:00</dd></dl></div>
  <div class="blk v-write"><span class="tag">Call</span><p><a href="tel:+14379991188">+1 437-999-1188</a></p><p class="note">Questions about beans, pastries or the day's menu.</p></div>
@@ -350,8 +349,8 @@ header a:not(.tag):not(.logo):hover,.cv a:not(.tag):hover{color:var(--or)}
 .foot .fs{display:flex;gap:20px}
 .foot .fs a{width:24px;height:24px;display:grid;place-items:center}
 .foot .fs svg{width:22px;height:22px}
-.foot .pill{border:1.5px solid #fff;border-radius:999px;padding:13px 26px;font:700 15px/1 Inter,sans-serif;transition:background .2s,color .2s,border-color .2s}
-.foot .pill:hover,.foot .pill:focus-visible{background:var(--or);border-color:var(--or);color:var(--ink)}
+.foot .fbtn{display:inline-flex;gap:.5em;align-items:center;border:1.5px solid #fff;padding:13px 20px;font:700 15px/1 Inter,sans-serif;text-transform:uppercase;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.foot .fbtn:hover,.foot .fbtn:focus-visible{background:var(--or);border-color:var(--or);color:var(--ink)}
 .foot .fn a:hover,.foot .fs a:hover,.foot .fb a:hover,.foot .fl:hover{color:var(--or)}
 .foot .fb{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 28px;margin-top:40px;padding-top:20px;border-top:1px solid #2e2e2e;font:500 13px/1.4 Inter,sans-serif;color:#a9a9a9}
 .foot .fb nav{display:flex;gap:26px}
@@ -365,7 +364,7 @@ header a:not(.tag):not(.logo):hover,.cv a:not(.tag):hover{color:var(--or)}
    <a href="https://instagram.com/elpachoroasters" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
    <a href="https://www.facebook.com/profile.php?id=61561766413690" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/></svg></a>
   </div>
-  <a class="pill" href="#visit">Visit Us</a>
+  <a class="fbtn beam" href="https://maps.google.com/?q=40+University+Ave+Unit+8+Toronto" target="_blank" rel="noopener">Get directions <span aria-hidden="true">→</span></a>
  </div>
  <div class="fb">
   <small>© 2026 El Pacho Coffee Roasters. All rights reserved.</small>
@@ -443,8 +442,21 @@ header a:not(.tag):not(.logo):hover,.cv a:not(.tag):hover{color:var(--or)}
 .anim .pic img,.anim .story-img img,.anim .space-img img{transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .4s}
 .anim .pic:hover img,.anim .story-img:hover img,.anim .space-img:hover img{transform:scale(1.05)}
 .anim .pic:hover .tag{transform:rotate(-2.5deg);transition:transform .25s}
-.anim .foot .pill{background:transparent linear-gradient(var(--or),var(--or)) no-repeat 0 0/0% 100%;transition:background-size .4s cubic-bezier(.6,0,.2,1),color .25s,border-color .25s}
-.anim .foot .pill:hover{background-size:100% 100%;background-color:transparent;color:var(--ink);border-color:var(--or)}
+.anim .foot .fbtn{background:transparent linear-gradient(var(--or),var(--or)) no-repeat 0 0/0% 100%;transition:background-size .4s cubic-bezier(.6,0,.2,1),color .25s,border-color .25s}
+.anim .foot .fbtn:hover{background-size:100% 100%;background-color:transparent;color:var(--ink);border-color:var(--or)}
+/* location buttons: an orange light runs around the border; on hover the button turns orange, the light turns white, no tilt */
+@property --ba{syntax:"<angle>";initial-value:0deg;inherits:false}
+@keyframes beamspin{to{--ba:360deg}}
+.anim .beam:not(.cta){position:relative}
+.anim .beam::before{content:"";position:absolute;inset:0;padding:2px;pointer-events:none;background:conic-gradient(from var(--ba),transparent 0 72%,var(--bc,#f26522) 92%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:beamspin 2.8s linear infinite}
+.anim .beam:hover,.anim .beam:focus-visible{--bc:#fff}
+.anim a.tag.beam:hover,.anim a.tag.beam:focus-visible{transform:none}
+/* scramble nav: on hover the word turns orange and its letters shuffle at the same time */
+.anim .sx{display:inline-block;white-space:nowrap;transition:color .2s}
+.anim .stage nav a.sx:hover{text-decoration:none}
+.anim .stage nav a.sx:hover:not(.done){color:var(--ink)}
+.anim .foot .fn a.sx:hover:not(.done){color:#fff}
+.anim .sx.done{color:var(--or)!important}
 </style>
 <script>
 {
@@ -460,6 +472,22 @@ header a:not(.tag):not(.logo):hover,.cv a:not(.tag):hover{color:var(--or)}
    const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}},{rootMargin:'0px 0px -12% 0px',threshold:.12});
    els.forEach(el=>io.observe(el));
   }else els.forEach(el=>el.classList.add('in'));
+  /* text scramble on nav links */
+  const UP='ABCDEFGHIJKLMNOPQRSTUVWXYZ#%&*+=/',LO='abcdefghijklmnopqrstuvwxyz#%&*+=/';
+  document.querySelectorAll('.stage nav a, .foot .fn a').forEach(el=>{
+   const word=el.textContent;el.classList.add('sx');el.setAttribute('aria-label',word);
+   let t=null;
+   const stop=()=>{clearInterval(t);t=null;el.textContent=word;el.style.width=''};
+   el.addEventListener('mouseenter',()=>{
+    clearInterval(t);el.classList.add('done');el.style.width=el.offsetWidth+'px';
+    let f=0;const total=word.length*2+5;
+    t=setInterval(()=>{f++;
+     el.textContent=[...word].map((c,i)=>{if(c===' '||f>=i*2+5)return c;const set=c===c.toLowerCase()&&c!==c.toUpperCase()?LO:UP;return set[Math.floor(Math.random()*set.length)]}).join('');
+     if(f>=total)stop();
+    },38);
+   });
+   el.addEventListener('mouseleave',()=>{stop();el.classList.remove('done')});
+  });
   /* parallax: photos drift at different speeds, desktop only */
   const speeds={'.s-pic':.07,'.m-pic':-.06,'.p-side':.09,'.p-main':-.04,'.p-stat':.06,'.m-word':.05};
   const layers=[];
